@@ -1,5 +1,9 @@
 # Stealth Patrolling AI Prototype (Unreal Engine 5)
 
+![Stealth Patrolling AI Showcase](docs/showcase.gif)
+
+*Highlights from `showcase.mp4` (stealth takedown & ragdoll, chase/platform traversal, and AI search debug visualization).*
+
 A Blueprint-only **Unreal Engine 5** stealth patrolling AI prototype built while learning Behavior Trees, Blackboards, AI Perception, EQS (Environment Query System), NavLink Proxy launching, Animation Notifies, and basic stealth takedowns.
 
 > **Project file:** `stealth_AIpatrol_BT.uproject` (configured for `EngineAssociation: "5.9"` — some assets retain UE 5.0/5.3 package versions from when the prototype was originally created, while `Patrolling_AI` and `BP_ThirdPersonCharacter` were re-saved in 5.9).
